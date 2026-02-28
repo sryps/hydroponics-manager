@@ -14,16 +14,9 @@ Automated pH and nutrient management for a hydroponic system. Reads sensor data,
 
 ## Wiring
 
-<table>
-<tr>
-<td><img src="docs/wiring.png" alt="Schematic" width="400"></td>
-<td><img src="docs/breadboard.png" alt="Breadboard" width="400"></td>
-</tr>
-<tr>
-<td align="center">Schematic</td>
-<td align="center">Breadboard</td>
-</tr>
-</table>
+![Schematic](docs/wiring.png)
+
+![Breadboard](docs/breadboard.png)
 
 ## How it works
 
